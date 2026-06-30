@@ -1,0 +1,15 @@
+[project]
+name = "ziwei-api"
+version = "0.1.0"
+description = "FastAPI backend for Ziwei Doushu charting and interpretation"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "pydantic",
+  "uvicorn",
+  "pyyaml",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

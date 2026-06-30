@@ -1,0 +1,48 @@
+{
+  "version": "core-rules-0.1",
+  "rules": [
+    {
+      "id": "life-palace-major-star",
+      "scope": "personality",
+      "conditions": {
+        "palace": "命宫",
+        "star_category": "major"
+      },
+      "weight": 5,
+      "interpretation": "命宫主星显示你的核心气质与行动模式较为鲜明，适合从主动选择中建立人生主轴。",
+      "cautions": "这类判断应结合三方四正和大限流年，不宜只凭单颗星曜下结论。"
+    },
+    {
+      "id": "career-palace-major-star",
+      "scope": "career",
+      "conditions": {
+        "palace": "官禄",
+        "star_category": "major"
+      },
+      "weight": 4,
+      "interpretation": "官禄宫有主星时，事业路径通常有明确施力点，适合把能力沉淀为长期专业标签。",
+      "cautions": "职业建议仍需结合现实行业、教育经历和机会窗口。"
+    },
+    {
+      "id": "wealth-palace-transformation",
+      "scope": "wealth",
+      "conditions": {
+        "palace": "财帛",
+        "has_transformation": true
+      },
+      "weight": 4,
+      "interpretation": "财帛宫出现四化，代表资源流动和金钱决策更容易成为阶段性主题。",
+      "cautions": "四化代表变化方向，不等于单纯吉凶。"
+    },
+    {
+      "id": "annual-focus",
+      "scope": "annual",
+      "conditions": {
+        "annual_palace": true
+      },
+      "weight": 3,
+      "interpretation": "流年宫位提示本年度较值得关注的生活领域，可作为年度规划的参考入口。",
+      "cautions": "流年解读应与大限、原局和实际年龄一起观察。"
+    }
+  ]
+}

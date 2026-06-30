@@ -1,0 +1,11 @@
+{
+  "name": "ziwei-doushu-app",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "packages/shared"
+  ],
+  "scripts": {
+    "test": "python3 -m pytest apps/api/tests -q && npm --prefix apps/web run typecheck"
+  }
+}
