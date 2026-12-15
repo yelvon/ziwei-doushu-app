@@ -136,8 +136,8 @@ export function calculateGuiguzi(input: GuiguziInput, today = new Date()) {
   const monthStem = (year.stemIndex * 2 + 2 + ((monthBranch - 2 + 12) % 12)) % 10
   const month = { stem: STEMS[monthStem], branch: BRANCHES[monthBranch], stemIndex: monthStem, branchIndex: monthBranch }
 
-  const anchor = utcDate(1994, 5, 25)
-  const dayIndex = ((47 + Math.round((utcDate(sy, sm, sd) - anchor) / DAY_MS)) % 60 + 60) % 60
+  const anchor = utcDate(2000, 1, 1)
+  const dayIndex = ((54 + Math.round((utcDate(sy, sm, sd) - anchor) / DAY_MS)) % 60 + 60) % 60
   const day = pillarFromIndex(dayIndex)
 
   const hourBranch = Math.floor((hh + 1) / 2) % 12

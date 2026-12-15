@@ -16,10 +16,10 @@ const PILLAR_NAMES = [
 
 export default function GuiguziPage() {
   const [form, setForm] = useState({
-    gender: 'female',
-    calendar: 'lunar',
-    birth_date: '1994-04-15',
-    birth_time: '11:30',
+    gender: 'male',
+    calendar: 'solar',
+    birth_date: '2000-01-01',
+    birth_time: '08:00',
     is_leap_month: false,
   })
   const [result, setResult] = useState(null)
