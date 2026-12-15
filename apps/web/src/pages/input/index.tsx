@@ -53,6 +53,7 @@ export default function InputPage() {
       </View>
 
       <Button loading={loading} type='primary' onClick={submit}>生成报告</Button>
+      <Button style={{ marginTop: 12 }} onClick={() => Taro.navigateTo({ url: '/pages/guiguzi/index' })}>鬼谷子两头钳推算</Button>
     </View>
   )
 }

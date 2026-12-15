@@ -3,6 +3,7 @@ export default defineAppConfig({
     'pages/input/index',
     'pages/chart/index',
     'pages/report/index',
+    'pages/guiguzi/index',
   ],
   window: {
     backgroundTextStyle: 'light',

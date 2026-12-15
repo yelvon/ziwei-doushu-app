@@ -1,0 +1,26 @@
+.gg-page { padding: 24px; max-width: 640px; margin: 0 auto; }
+.gg-card { background: #fffdf7; border: 1px solid #e8dcc0; border-radius: 18px; padding: 20px; margin-bottom: 18px; box-shadow: 0 8px 24px rgba(90, 70, 20, 0.08); }
+.gg-eyebrow { display: block; text-align: center; letter-spacing: 6px; font-size: 12px; color: #9a8a63; }
+.gg-title { display: block; text-align: center; font-size: 26px; font-weight: 700; color: #2b2110; margin: 8px 0 2px; }
+.gg-sub { display: block; text-align: center; font-size: 13px; color: #8a7a55; }
+.gg-field { display: block; padding: 12px 0; border-bottom: 1px solid #f0e6cf; font-size: 15px; color: #2b2110; }
+.gg-input { padding: 12px 0; border-bottom: 1px solid #f0e6cf; font-size: 15px; }
+.gg-error { display: block; color: #b3261e; font-size: 14px; margin-top: 12px; }
+.gg-pillars { display: flex; gap: 8px; margin: 18px 0; }
+.gg-pillar { flex: 1; text-align: center; border: 1px solid #e8dcc0; border-radius: 12px; padding: 10px 2px; }
+.gg-pillar-day { border-color: #b8860b; }
+.gg-pillar-label { display: block; font-size: 11px; color: #9a8a63; }
+.gg-pillar-text { display: block; font-size: 22px; font-weight: 700; color: #2b2110; }
+.gg-pillar-god { display: block; font-size: 11px; color: #9a8a63; }
+.gg-poem { border-top: 1px solid #e8dcc0; border-bottom: 1px solid #e8dcc0; padding: 14px 6px; text-align: center; }
+.gg-poem-line { display: block; font-size: 15px; line-height: 1.9; color: #2b2110; }
+.gg-hour { display: block; text-align: center; margin-top: 12px; font-size: 14px; color: #7a5c00; }
+.gg-h { display: block; font-weight: 700; font-size: 16px; color: #2b2110; margin: 18px 0 8px; }
+.gg-text { display: block; font-size: 14px; line-height: 1.8; color: #4a3d22; }
+.gg-cycle { display: block; font-size: 13px; line-height: 2; color: #4a3d22; }
+.gg-cycle-current { font-weight: 700; color: #b8860b; }
+.gg-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.gg-cell { width: 46%; border: 1px solid #e8dcc0; border-radius: 12px; padding: 10px; box-sizing: border-box; }
+.gg-cell-title { display: block; font-weight: 700; font-size: 13px; color: #2b2110; }
+.gg-cell-text { display: block; font-size: 13px; line-height: 1.6; color: #6b5c3a; margin-top: 4px; }
+.gg-foot { display: block; text-align: center; font-size: 11px; color: #b3a37e; margin-top: 16px; }

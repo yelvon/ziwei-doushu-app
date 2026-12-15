@@ -6,6 +6,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
 from ziwei_api.core.chart import BirthInput, build_chart
+from ziwei_api.core.guiguzi import calculate_guiguzi
 from ziwei_api.core.rules import RuleEngine, load_rules
 from ziwei_api.services.reports import DeterministicReportProvider, ReportService
 
@@ -36,6 +37,22 @@ class ReportCreatePayload(BaseModel):
 @app.get("/health")
 def health() -> dict[str, str]:
     return {"status": "ok"}
+
+
+class GuiguziPayload(BaseModel):
+    gender: str
+    calendar: str
+    birth_date: str
+    birth_time: str
+    is_leap_month: bool = False
+
+
+@app.post("/api/v1/guiguzi")
+def create_guiguzi(payload: GuiguziPayload) -> dict:
+    try:
+        return calculate_guiguzi(**payload.model_dump())
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
 
 
 @app.post("/api/v1/charts")
