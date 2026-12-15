@@ -21,5 +21,12 @@ export default defineConfig({
   h5: {
     publicPath: '/',
     staticDirectory: 'static',
+    // 本项目 CSS 按真实 CSS px 编写（移动端 375 宽设计），
+    // 关闭 px→rem 转换，避免按 750 设计稿换算后整体缩半、左右大留白。
+    postcss: {
+      pxtransform: {
+        enable: false,
+      },
+    },
   },
 })
