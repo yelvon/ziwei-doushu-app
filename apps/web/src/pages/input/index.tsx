@@ -9,7 +9,7 @@ export default function InputPage() {
       <View className='hero'>
         <Text className='hero-seal'>东方命理 · 传统条文</Text>
         <Text className='hero-title'>观命</Text>
-        <Text className='hero-sub'>紫微斗数 · 鬼谷子两头钳</Text>
+        <Text className='hero-sub'>鬼谷子两头钳 · 紫微斗数 · 子平八字</Text>
         <View className='hero-rule' />
       </View>
 
@@ -30,6 +30,17 @@ export default function InputPage() {
           <View className='entry-main'>
             <Text className='entry-name'>紫微斗数</Text>
             <Text className='entry-desc'>十二宫命盘：十四主星、生年四化与大限，逐宫白话解读，本地即时排盘。</Text>
+          </View>
+          <Text className='entry-arrow'>›</Text>
+        </View>
+      </Button>
+
+      <Button className='entry' onClick={() => Taro.navigateTo({ url: '/pages/bazi/index' })}>
+        <View className='entry-row'>
+          <Text className='entry-glyph'>字</Text>
+          <View className='entry-main'>
+            <Text className='entry-name'>子平八字</Text>
+            <Text className='entry-desc'>四柱命盘：五行十神、格局喜忌、大运流年，逐项白话解读，本地即时排盘。</Text>
           </View>
           <Text className='entry-arrow'>›</Text>
         </View>

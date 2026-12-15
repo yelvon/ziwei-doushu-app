@@ -1,0 +1,71 @@
+/* 八字命盘：四柱大字卡 + 五行条 + 大运横滚，沿用深墨鎏金设计系统 */
+.bz-empty{text-align:center;padding:30px 24px}
+.bz-empty-glyph{display:block;font-family:var(--serif);font-size:34px;color:var(--gold);opacity:.55;margin-bottom:12px}
+.bz-result{animation:bz-in .45s ease both;scroll-margin-top:16px}
+@keyframes bz-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.bz-h{display:block;font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:4px;color:var(--text);margin-bottom:12px}
+.bz-text{display:block;font-size:15px;line-height:1.95;color:var(--text)}
+.bz-plate-card{padding:16px 10px}
+@media (min-width:641px){.bz-plate-card{padding:22px 20px}}
+.bz-head{text-align:center;padding:4px 8px 16px}
+.bz-eyebrow{display:block;font-size:12px;letter-spacing:5px;text-indent:5px;color:var(--gold)}
+.bz-title{display:block;font-family:var(--serif);font-size:28px;font-weight:700;letter-spacing:5px;text-indent:5px;color:var(--text);margin:10px 0 6px;text-wrap:balance}
+.bz-meta{display:block;font-size:13px;color:var(--text-2);font-variant-numeric:tabular-nums;line-height:1.7}
+.bz-pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bz-pillar{border:1px solid var(--line-soft);border-radius:14px;background:rgba(0,0,0,.3);padding:14px 6px 12px;text-align:center;box-sizing:border-box}
+.bz-pillar-day{border-color:var(--gold);background:radial-gradient(120% 100% at 50% 0%,rgba(217,180,91,.16),rgba(0,0,0,.3) 72%);box-shadow:0 0 0 1px rgba(217,180,91,.35)}
+.bz-pillar-label{display:block;font-size:12px;letter-spacing:3px;text-indent:3px;color:var(--text-3)}
+.bz-god{display:block;margin-top:6px;font-size:12.5px;color:var(--gold-bright);letter-spacing:1px}
+.bz-ganzhi{display:block;font-family:var(--serif);font-size:27px;font-weight:700;letter-spacing:1px;line-height:1.35;color:var(--text);margin:2px 0;white-space:nowrap}
+.bz-hidden{display:block;font-size:11.5px;line-height:1.85;color:var(--text-2)}
+.bz-hidden-line{display:block;white-space:nowrap}
+.bz-hidden b{color:var(--text);font-weight:600}
+.bz-nayin{display:block;margin-top:8px;padding-top:8px;border-top:1px dashed rgba(61,52,33,.55);font-size:11.5px;line-height:1.7;color:var(--text-3)}
+.bz-el-row{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.bz-el-row:last-child{margin-bottom:0}
+.bz-el-name{flex:0 0 auto;width:44px;font-family:var(--serif);font-size:16px;font-weight:700;color:var(--text)}
+.bz-el-track{flex:1;height:12px;border-radius:999px;background:rgba(0,0,0,.4);border:1px solid var(--line-soft);overflow:hidden}
+.bz-el-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold-deep),var(--gold-bright));transition:width .5s ease}
+.bz-el-num{flex:0 0 auto;width:76px;text-align:right;font-size:13px;color:var(--text-2);font-variant-numeric:tabular-nums}
+.bz-score{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.bz-score-num{font-family:var(--serif);font-size:40px;font-weight:700;color:var(--gold-bright);font-variant-numeric:tabular-nums;line-height:1}
+.bz-score-level{font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:3px;color:var(--text)}
+.bz-parts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.bz-part{border:1px solid var(--line-soft);border-radius:12px;background:rgba(0,0,0,.28);padding:10px 8px;text-align:center}
+.bz-part-name{display:block;font-size:12px;letter-spacing:2px;color:var(--text-3)}
+.bz-part-num{display:block;margin-top:4px;font-size:18px;font-weight:700;color:var(--text);font-variant-numeric:tabular-nums}
+.bz-part-max{font-size:12px;color:var(--text-3);font-weight:400}
+.bz-tags{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.bz-tag{font-size:13.5px;line-height:1.5;padding:5px 13px;border-radius:999px;border:1px solid var(--line);color:var(--gold-bright);background:rgba(217,180,91,.08)}
+.bz-tag-bad{color:var(--danger);border-color:rgba(255,157,138,.4);background:rgba(255,120,90,.06)}
+.bz-tag-label{font-size:13px;color:var(--text-3);letter-spacing:2px;line-height:2.1}
+.bz-shensha{display:flex;flex-wrap:wrap;gap:8px}
+.bz-sha{border:1px solid var(--line-soft);border-radius:12px;background:rgba(0,0,0,.28);padding:9px 13px;max-width:100%;box-sizing:border-box}
+.bz-sha-name{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--gold-bright);letter-spacing:1px}
+.bz-sha-where{font-size:12px;color:var(--text-3);margin-left:7px}
+.bz-sha-text{display:block;margin-top:3px;font-size:12.5px;line-height:1.65;color:var(--text-2)}
+.bz-scroll{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.bz-cycle{flex:0 0 auto;width:118px;border:1px solid var(--line-soft);border-radius:14px;background:rgba(0,0,0,.3);padding:13px 10px;text-align:center;box-sizing:border-box}
+.bz-cycle-now{border-color:var(--gold);background:radial-gradient(120% 100% at 50% 0%,rgba(217,180,91,.18),rgba(0,0,0,.3) 72%);box-shadow:0 0 0 1px rgba(217,180,91,.35)}
+.bz-cycle-gz{display:block;font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:3px;text-indent:3px;color:var(--text)}
+.bz-cycle-god{display:block;margin-top:3px;font-size:12.5px;color:var(--gold-bright)}
+.bz-cycle-age{display:block;margin-top:7px;font-size:12px;color:var(--text-2);font-variant-numeric:tabular-nums;line-height:1.6}
+.bz-badge{display:inline-block;margin-top:7px;font-size:10.5px;line-height:1.6;color:#241a05;background:linear-gradient(180deg,var(--gold-bright),var(--gold));border-radius:999px;padding:0 8px;font-weight:700}
+.bz-cycle-text{display:block;margin-top:8px;font-size:11.5px;line-height:1.65;color:var(--text-3);text-align:left}
+.bz-years{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.bz-year{border:1px solid var(--line-soft);border-radius:14px;background:rgba(0,0,0,.3);padding:12px 8px;text-align:center;box-sizing:border-box}
+.bz-year-now{border-color:var(--gold);box-shadow:0 0 0 1px rgba(217,180,91,.35)}
+.bz-year-num{display:block;font-size:13px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.bz-year-gz{display:block;margin-top:3px;font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:2px;text-indent:2px;color:var(--text)}
+.bz-year-god{display:block;margin-top:3px;font-size:12px;color:var(--text-2)}
+.bz-year-tag{display:inline-block;margin-top:6px;font-size:11px;line-height:1.6;padding:0 8px;border-radius:999px;border:1px solid var(--line);color:var(--gold-bright)}
+.bz-year-tag-bad{color:var(--danger);border-color:rgba(255,157,138,.4)}
+.bz-year-tag-flat{color:var(--text-3);border-color:var(--line-soft)}
+.bz-notes{display:block;font-size:12.5px;line-height:1.9;color:var(--text-3)}
+.bz-small{display:block;font-size:12.5px;line-height:1.8;color:var(--text-3);margin-top:10px}
+@media (max-width:380px){
+  .bz-ganzhi{font-size:23px;letter-spacing:0}
+  .bz-title{font-size:24px}
+  .bz-hidden{font-size:11px}
+  .bz-years{grid-template-columns:repeat(2,1fr)}
+}

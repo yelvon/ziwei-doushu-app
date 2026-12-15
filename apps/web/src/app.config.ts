@@ -5,11 +5,12 @@ export default defineAppConfig({
     'pages/report/index',
     'pages/guiguzi/index',
     'pages/ziwei/index',
+    'pages/bazi/index',
   ],
   window: {
     backgroundTextStyle: 'light',
     navigationBarBackgroundColor: '#14110b',
-    navigationBarTitleText: '观命 · 紫微斗数与鬼谷子',
+    navigationBarTitleText: '观命 · 鬼谷子紫微八字',
     navigationBarTextStyle: 'white',
   },
 })
