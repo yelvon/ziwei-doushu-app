@@ -8,6 +8,7 @@ from pydantic import BaseModel
 from ziwei_api.core.chart import BirthInput, build_chart
 from ziwei_api.core.guiguzi import calculate_guiguzi
 from ziwei_api.core.bazi import calculate_bazi
+from ziwei_api.core.chenggu import calculate_chenggu
 from ziwei_api.core.ziwei import calculate_ziwei
 from ziwei_api.core.rules import RuleEngine, load_rules
 from ziwei_api.services.reports import DeterministicReportProvider, ReportService
@@ -69,6 +70,14 @@ def create_ziwei(payload: GuiguziPayload) -> dict:
 def create_bazi(payload: GuiguziPayload) -> dict:
     try:
         return calculate_bazi(**payload.model_dump())
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+
+
+@app.post("/api/v1/chenggu")
+def create_chenggu(payload: GuiguziPayload) -> dict:
+    try:
+        return calculate_chenggu(**payload.model_dump())
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
 

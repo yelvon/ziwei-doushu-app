@@ -1,0 +1,32 @@
+/* 称骨页：秤杆视觉 + 四项明细 + 歌诗对照 */
+.cg-empty{text-align:center}
+.cg-empty-glyph{display:block;font-family:var(--serif);font-size:40px;color:var(--gold);margin-bottom:12px}
+.cg-result{animation:cg-in .35s ease}
+@keyframes cg-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.cg-plate{text-align:center}
+.cg-eyebrow{display:block;font-size:13px;letter-spacing:4px;color:var(--gold)}
+.cg-total{display:block;font-family:var(--serif);font-size:52px;font-weight:700;letter-spacing:8px;text-indent:8px;color:var(--text);margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.cg-meta{display:block;font-size:13px;line-height:1.7;color:var(--text-2)}
+.cg-scale{margin:34px 6px 8px}
+.cg-beam{position:relative;height:6px;border-radius:3px;background:rgba(0,0,0,.45);border:1px solid var(--line-soft)}
+.cg-beam-fill{position:absolute;left:0;top:0;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--gold-deep),var(--gold-bright));transition:width .5s ease}
+.cg-weight{position:absolute;top:-26px;transform:translateX(-50%);transition:left .5s ease}
+.cg-weight-body{width:22px;height:22px;margin:0 auto;border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 35% 30%,var(--gold-bright),var(--gold-deep));box-shadow:0 4px 12px rgba(0,0,0,.5)}
+.cg-weight-line{width:2px;height:12px;margin:0 auto;background:var(--gold)}
+.cg-ticks{display:flex;justify-content:space-between;margin-top:10px;font-size:11px;letter-spacing:1px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.cg-parts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}
+.cg-part{background:rgba(0,0,0,.32);border:1px solid var(--line-soft);border-radius:14px;padding:14px 4px 12px}
+.cg-part-label{display:block;font-size:12px;letter-spacing:4px;text-indent:4px;color:var(--text-3)}
+.cg-part-basis{display:block;font-family:var(--serif);font-size:17px;font-weight:700;color:var(--text);margin:6px 0 4px}
+.cg-part-weight{display:block;font-size:14px;color:var(--gold-bright);font-variant-numeric:tabular-nums}
+.cg-h{display:block;font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:3px;color:var(--text)}
+.cg-song-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+.cg-mode{display:flex;background:rgba(0,0,0,.35);border:1px solid var(--line-soft);border-radius:12px;padding:3px;gap:3px;flex:0 0 auto}
+.cg-mode-btn{min-height:44px;line-height:44px;padding:0 14px;border:0;border-radius:9px;background:transparent;color:var(--text-2);font-size:14px;letter-spacing:2px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.cg-mode-on{background:linear-gradient(180deg,var(--gold-bright),var(--gold));color:#241a05;font-weight:700}
+.cg-line{padding:12px 0;border-bottom:1px solid var(--line-soft)}
+.cg-line:last-of-type{border-bottom:0}
+.cg-line-orig{display:block;font-family:var(--serif);font-size:19px;letter-spacing:2px;color:var(--text);line-height:1.6}
+.cg-line-note{display:block;margin-top:6px;font-size:14px;line-height:1.75;color:var(--text-2)}
+.cg-summary{margin-top:16px;border-left:3px solid var(--gold);background:rgba(217,180,91,.07);border-radius:0 14px 14px 0;padding:16px 18px}
+.cg-summary text{font-size:15px;line-height:1.85;color:var(--text)}
