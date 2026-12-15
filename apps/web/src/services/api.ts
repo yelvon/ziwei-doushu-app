@@ -1,7 +1,9 @@
 // @ts-nocheck
 import Taro from '@tarojs/taro'
 
-const API_BASE = process.env.TARO_APP_API_BASE || 'http://localhost:8000'
+const API_BASE =
+  (typeof process !== 'undefined' && process.env && process.env.TARO_APP_API_BASE) ||
+  'http://localhost:8000'
 
 export async function createChart(birth) {
   const response = await Taro.request({

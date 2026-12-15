@@ -11,6 +11,9 @@ export default defineConfig({
   },
   sourceRoot: 'src',
   outputRoot: 'dist',
+  defineConstants: {
+    'process.env.TARO_APP_API_BASE': JSON.stringify(process.env.TARO_APP_API_BASE || ''),
+  },
   plugins: [],
   framework: 'react',
   compiler: 'webpack5',
