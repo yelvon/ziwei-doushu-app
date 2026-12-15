@@ -7,8 +7,8 @@ export default defineAppConfig({
   ],
   window: {
     backgroundTextStyle: 'light',
-    navigationBarBackgroundColor: '#17102a',
-    navigationBarTitleText: '紫微斗数',
+    navigationBarBackgroundColor: '#14110b',
+    navigationBarTitleText: '观命 · 紫微斗数与鬼谷子',
     navigationBarTextStyle: 'white',
   },
 })

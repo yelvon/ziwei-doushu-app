@@ -1,26 +1,56 @@
-.gg-page { padding: 24px; max-width: 640px; margin: 0 auto; }
-.gg-card { background: #fffdf7; border: 1px solid #e8dcc0; border-radius: 18px; padding: 20px; margin-bottom: 18px; box-shadow: 0 8px 24px rgba(90, 70, 20, 0.08); }
-.gg-eyebrow { display: block; text-align: center; letter-spacing: 6px; font-size: 12px; color: #9a8a63; }
-.gg-title { display: block; text-align: center; font-size: 26px; font-weight: 700; color: #2b2110; margin: 8px 0 2px; }
-.gg-sub { display: block; text-align: center; font-size: 13px; color: #8a7a55; }
-.gg-field { display: block; padding: 12px 0; border-bottom: 1px solid #f0e6cf; font-size: 15px; color: #2b2110; }
-.gg-input { padding: 12px 0; border-bottom: 1px solid #f0e6cf; font-size: 15px; }
-.gg-error { display: block; color: #b3261e; font-size: 14px; margin-top: 12px; }
-.gg-pillars { display: flex; gap: 8px; margin: 18px 0; }
-.gg-pillar { flex: 1; text-align: center; border: 1px solid #e8dcc0; border-radius: 12px; padding: 10px 2px; }
-.gg-pillar-day { border-color: #b8860b; }
-.gg-pillar-label { display: block; font-size: 11px; color: #9a8a63; }
-.gg-pillar-text { display: block; font-size: 22px; font-weight: 700; color: #2b2110; }
-.gg-pillar-god { display: block; font-size: 11px; color: #9a8a63; }
-.gg-poem { border-top: 1px solid #e8dcc0; border-bottom: 1px solid #e8dcc0; padding: 14px 6px; text-align: center; }
-.gg-poem-line { display: block; font-size: 15px; line-height: 1.9; color: #2b2110; }
-.gg-hour { display: block; text-align: center; margin-top: 12px; font-size: 14px; color: #7a5c00; }
-.gg-h { display: block; font-weight: 700; font-size: 16px; color: #2b2110; margin: 18px 0 8px; }
-.gg-text { display: block; font-size: 14px; line-height: 1.8; color: #4a3d22; }
-.gg-cycle { display: block; font-size: 13px; line-height: 2; color: #4a3d22; }
-.gg-cycle-current { font-weight: 700; color: #b8860b; }
-.gg-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
-.gg-cell { width: 46%; border: 1px solid #e8dcc0; border-radius: 12px; padding: 10px; box-sizing: border-box; }
-.gg-cell-title { display: block; font-weight: 700; font-size: 13px; color: #2b2110; }
-.gg-cell-text { display: block; font-size: 13px; line-height: 1.6; color: #6b5c3a; margin-top: 4px; }
-.gg-foot { display: block; text-align: center; font-size: 11px; color: #b3a37e; margin-top: 16px; }
+.gg-empty{text-align:center;padding:30px 24px}
+.gg-empty-glyph{display:block;font-family:var(--serif);font-size:34px;color:var(--gold);opacity:.55;margin-bottom:12px}
+.gg-result{animation:gg-in .45s ease both;scroll-margin-top:16px}
+@keyframes gg-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.gg-plate{text-align:center;background:radial-gradient(120% 90% at 50% 0%,rgba(217,180,91,.14),transparent 60%),linear-gradient(180deg,var(--ink-3),var(--ink-2))}
+.gg-eyebrow{display:block;font-size:12px;letter-spacing:5px;text-indent:5px;color:var(--gold)}
+.gg-ge{display:block;font-family:var(--serif);font-size:34px;font-weight:700;letter-spacing:6px;text-indent:6px;color:var(--text);margin:12px 0 8px;text-wrap:balance}
+.gg-meta{display:block;font-size:13px;color:var(--text-2);font-variant-numeric:tabular-nums;line-height:1.7}
+.gg-pillars{display:flex;gap:9px;margin:22px 0 4px}
+.gg-pillar{flex:1;min-width:0;border:1px solid var(--line-soft);border-radius:16px;padding:14px 2px 12px;background:rgba(0,0,0,.28)}
+.gg-pillar-day{border-color:var(--gold);background:rgba(217,180,91,.09);box-shadow:0 0 0 1px rgba(217,180,91,.35),0 8px 22px rgba(217,180,91,.12)}
+.gg-pillar-label{display:block;font-size:11px;letter-spacing:3px;text-indent:3px;color:var(--text-3)}
+.gg-pillar-text{display:block;font-family:var(--serif);font-size:27px;font-weight:700;letter-spacing:2px;color:var(--text);margin:6px 0 4px}
+.gg-pillar-day .gg-pillar-text{color:var(--gold-bright)}
+.gg-pillar-god{display:block;font-size:12px;color:var(--text-2)}
+.gg-hour-box{margin-top:16px;border-top:1px solid var(--line-soft);padding-top:16px}
+.gg-hour-title{display:block;font-family:var(--serif);font-size:17px;font-weight:700;letter-spacing:2px;color:var(--gold-bright)}
+.gg-hour-note{display:block;margin-top:6px;font-size:14px;color:var(--text-2);line-height:1.7}
+.gg-hour-plain{margin-top:4px}
+.gg-card-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:8px}
+.gg-mode{flex:0 0 186px}
+.gg-mode .seg-btn{min-height:40px;font-size:14px;letter-spacing:1px;white-space:nowrap;padding:0}
+.gg-h{display:block;font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:4px;color:var(--text);margin-bottom:12px}
+.gg-card-head .gg-h{margin-bottom:0}
+.gg-verse{padding:9px 2px;border-bottom:1px dashed rgba(61,52,33,.55)}
+.gg-verse:last-child{border-bottom:0}
+.gg-verse-orig{display:block;font-family:var(--serif);font-size:17px;letter-spacing:1px;line-height:1.65;color:var(--text)}
+.gg-verse-plain{display:block;margin-top:3px;font-size:14px;line-height:1.75;color:var(--text-2)}
+.gg-verse-plain::before{content:"解 · ";color:var(--gold);font-size:12px;letter-spacing:1px}
+.gg-shuyun{margin-top:14px;padding:14px 16px;border:1px solid var(--line-soft);border-radius:14px;background:rgba(217,180,91,.05)}
+.gg-shuyun-label{display:block;font-size:12px;letter-spacing:4px;color:var(--gold);margin-bottom:6px}
+.gg-text{display:block;font-size:15px;line-height:1.95;color:var(--text)}
+.gg-judge-plain{display:block;margin-top:12px;padding:14px 16px;border-left:3px solid var(--gold);border-radius:0 12px 12px 0;background:rgba(217,180,91,.06);font-size:15px;line-height:1.85;color:var(--text)}
+.gg-acc{border-top:1px solid var(--line-soft)}
+.gg-acc:first-of-type{border-top:0}
+.gg-acc-head{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:0 2px;background:transparent;border:0;cursor:pointer;text-align:left}
+.gg-acc-name{font-family:var(--serif);font-size:17px;font-weight:700;letter-spacing:3px;color:var(--text)}
+.gg-acc-hint{flex:1;min-width:0;font-size:13px;color:var(--text-3)}
+.gg-acc-chev{color:var(--gold);font-size:18px;transition:transform .2s ease}
+.gg-acc-chev-open{transform:rotate(180deg)}
+.gg-acc-body{padding:2px 2px 14px;animation:gg-in .3s ease both}
+.gg-dayun{display:flex;gap:9px;overflow-x:auto;padding:16px 2px 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.gg-dayun::-webkit-scrollbar{display:none}
+.gg-cycle{position:relative;flex:0 0 88px;text-align:center;border:1px solid var(--line-soft);border-radius:16px;padding:16px 4px 12px;background:rgba(0,0,0,.28);box-sizing:border-box}
+.gg-cycle-current{border-color:var(--gold);background:rgba(217,180,91,.1);box-shadow:0 8px 22px rgba(217,180,91,.14)}
+.gg-cycle-badge{position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:linear-gradient(180deg,var(--gold-bright),var(--gold));color:#241a05;font-size:11px;font-weight:700;letter-spacing:2px;text-indent:2px;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.gg-cycle-pillar{display:block;font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:2px;color:var(--text)}
+.gg-cycle-current .gg-cycle-pillar{color:var(--gold-bright)}
+.gg-cycle-god{display:block;margin-top:4px;font-size:12px;color:var(--text-2)}
+.gg-cycle-age{display:block;margin-top:8px;font-size:12px;color:var(--text-2);font-variant-numeric:tabular-nums}
+.gg-cycle-year{display:block;margin-top:2px;font-size:11px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.gg-grid{display:flex;flex-wrap:wrap;gap:12px}
+.gg-cell{width:calc(50% - 6px);margin-bottom:0;padding:18px;box-sizing:border-box}
+.gg-cell-title{display:block;font-family:var(--serif);font-size:15px;font-weight:700;letter-spacing:3px;color:var(--gold-bright);margin-bottom:8px}
+.gg-cell-text{display:block;font-size:14px;line-height:1.75;color:var(--text-2)}
+@media (max-width:380px){.gg-ge{font-size:29px}.gg-pillar-text{font-size:23px}.gg-cell{width:100%}}
