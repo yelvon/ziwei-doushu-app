@@ -4,6 +4,7 @@ export default defineAppConfig({
     'pages/chart/index',
     'pages/report/index',
     'pages/guiguzi/index',
+    'pages/ziwei/index',
   ],
   window: {
     backgroundTextStyle: 'light',

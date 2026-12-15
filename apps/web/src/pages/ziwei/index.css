@@ -1,0 +1,65 @@
+/* 紫微命盘：4×4 方盘，手机铺满宽度，桌面居中限宽（沿用深墨鎏金设计系统） */
+.zw-empty{text-align:center;padding:30px 24px}
+.zw-empty-glyph{display:block;font-family:var(--serif);font-size:34px;color:var(--gold);opacity:.55;margin-bottom:12px}
+.zw-result{animation:zw-in .45s ease both;scroll-margin-top:16px}
+@keyframes zw-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.zw-h{display:block;font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:4px;color:var(--text);margin-bottom:12px}
+.zw-text{display:block;font-size:15px;line-height:1.95;color:var(--text)}
+.zw-plate-card{padding:14px 10px}
+@media (min-width:641px){.zw-plate-card{padding:20px}}
+.zw-plate-head{text-align:center;padding:4px 8px 14px}
+.zw-eyebrow{display:block;font-size:12px;letter-spacing:5px;text-indent:5px;color:var(--gold)}
+.zw-title{display:block;font-family:var(--serif);font-size:28px;font-weight:700;letter-spacing:5px;text-indent:5px;color:var(--text);margin:10px 0 6px;text-wrap:balance}
+.zw-meta{display:block;font-size:13px;color:var(--text-2);font-variant-numeric:tabular-nums;line-height:1.7}
+.zw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.zw-cell{position:relative;display:flex;flex-direction:column;align-items:stretch;text-align:left;min-height:104px;padding:8px 7px 7px;border:1px solid var(--line-soft);border-radius:12px;background:rgba(0,0,0,.3);cursor:pointer;box-sizing:border-box;transition:border-color .18s ease,background-color .18s ease}
+.zw-cell:hover{border-color:var(--line)}
+.zw-cell-on{border-color:var(--gold);background:rgba(217,180,91,.1);box-shadow:0 0 0 1px rgba(217,180,91,.4),0 8px 22px rgba(217,180,91,.12)}
+.zw-cell-ming{background:radial-gradient(120% 100% at 50% 0%,rgba(217,180,91,.16),rgba(0,0,0,.3) 70%)}
+.zw-cell-top{display:flex;align-items:center;gap:4px;margin-bottom:5px}
+.zw-cell-name{font-family:var(--serif);font-size:13px;font-weight:700;letter-spacing:1px;color:var(--gold-bright);white-space:nowrap}
+.zw-badge{font-size:10px;line-height:1.5;color:#241a05;background:linear-gradient(180deg,var(--gold-bright),var(--gold));border-radius:999px;padding:0 6px;font-weight:700;white-space:nowrap}
+.zw-badge-ghost{color:var(--gold);background:transparent;border:1px solid var(--line)}
+.zw-major{display:block;font-family:var(--serif);font-size:15px;font-weight:700;letter-spacing:1px;line-height:1.45;color:var(--text);white-space:nowrap}
+.zw-bright{font-size:10px;font-weight:400;color:var(--text-3);margin-left:2px}
+.zw-sihua{font-size:10px;font-weight:700;color:var(--gold-bright);margin-left:3px}
+.zw-sihua-ji{color:var(--danger)}
+.zw-empty-major{display:block;font-size:12px;color:var(--text-3);line-height:1.6}
+.zw-minors{display:block;margin-top:3px;font-size:11px;line-height:1.65;color:var(--text-2)}
+.zw-minor{white-space:nowrap}
+.zw-cell-foot{margin-top:auto;padding-top:6px;display:flex;justify-content:space-between;align-items:baseline;gap:4px}
+.zw-ganzhi{font-family:var(--serif);font-size:12px;letter-spacing:0;color:var(--text-3);white-space:nowrap}
+.zw-decade{font-size:9.5px;color:var(--text-3);font-variant-numeric:tabular-nums;white-space:nowrap}
+.zw-decade-now{color:var(--gold-bright);font-weight:700}
+.zw-center{grid-column:2/4;grid-row:2/4;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px solid var(--line);border-radius:12px;padding:12px 8px;background:radial-gradient(120% 90% at 50% 0%,rgba(217,180,91,.15),transparent 65%),rgba(0,0,0,.35);box-sizing:border-box}
+.zw-center-bureau{display:block;font-family:var(--serif);font-size:22px;font-weight:700;letter-spacing:4px;text-indent:4px;color:var(--gold-bright)}
+.zw-center-line{display:block;margin-top:7px;font-size:12.5px;line-height:1.7;color:var(--text-2);font-variant-numeric:tabular-nums}
+.zw-center-line b{color:var(--text);font-weight:700}
+.zw-hint{display:block;text-align:center;margin-top:12px;font-size:12px;letter-spacing:2px;color:var(--text-3)}
+.zw-detail-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.zw-detail-name{font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:3px;color:var(--text)}
+.zw-detail-meta{font-size:13px;color:var(--text-2);font-variant-numeric:tabular-nums}
+.zw-stars-line{display:block;font-size:14px;line-height:1.8;color:var(--gold-bright);margin-bottom:8px}
+.zw-sihua-row{display:flex;gap:12px;padding:11px 2px;border-bottom:1px dashed rgba(61,52,33,.55);align-items:flex-start}
+.zw-sihua-row:last-child{border-bottom:0}
+.zw-sihua-tag{flex:0 0 auto;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:radial-gradient(circle at 35% 30%,rgba(240,212,136,.22),rgba(217,180,91,.05));color:var(--gold-bright);font-family:var(--serif);font-size:17px;font-weight:700;line-height:44px;text-align:center}
+.zw-sihua-tag-ji{color:var(--danger);border-color:rgba(255,157,138,.45)}
+.zw-sihua-body{flex:1;min-width:0}
+.zw-sihua-title{display:block;font-size:15px;font-weight:700;color:var(--text);margin-bottom:3px}
+.zw-sihua-text{display:block;font-size:14px;line-height:1.75;color:var(--text-2)}
+.zw-acc{border-top:1px solid var(--line-soft)}
+.zw-acc:first-of-type{border-top:0}
+.zw-acc-head{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:0 2px;background:transparent;border:0;cursor:pointer;text-align:left}
+.zw-acc-name{font-family:var(--serif);font-size:17px;font-weight:700;letter-spacing:3px;color:var(--text);white-space:nowrap}
+.zw-acc-hint{flex:1;min-width:0;font-size:13px;color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zw-acc-chev{color:var(--gold);font-size:18px;transition:transform .2s ease}
+.zw-acc-chev-open{transform:rotate(180deg)}
+.zw-acc-body{padding:2px 2px 14px;animation:zw-in .3s ease both}
+.zw-notes{display:block;font-size:12.5px;line-height:1.9;color:var(--text-3)}
+@media (max-width:380px){
+  .zw-cell{min-height:100px;padding:7px 6px 6px}
+  .zw-major{font-size:14px}
+  .zw-cell-name{font-size:12px;letter-spacing:1px}
+  .zw-title{font-size:24px}
+  .zw-center-bureau{font-size:19px}
+}
