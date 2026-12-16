@@ -1,6 +1,7 @@
 // @ts-nocheck
 import React, { useEffect, useRef, useState } from 'react'
-import { Button, Input, Switch, Text, View } from '@tarojs/components'
+import { Button, Text, View } from '@tarojs/components'
+import BirthDateTimePicker from '../../components/BirthDateTimePicker'
 import { calculateGuiguzi } from '../../services/guiguzi'
 import './index.css'
 
@@ -70,7 +71,7 @@ export default function GuiguziPage() {
       setResult(r)
     } catch (e) {
       setResult(null)
-      setError((e.message || '推算失败') + '。请检查日期与时间格式后重试。')
+      setError((e.message || '推算失败') + '。请检查出生日期与时间后重试。')
     } finally {
       setBusy(false)
     }
@@ -94,16 +95,7 @@ export default function GuiguziPage() {
         <Seg label='性别' value={form.gender} options={[['male', '男命'], ['female', '女命']]} onChange={(v) => setForm({ ...form, gender: v })} />
         <Text className='field-label'>历法</Text>
         <Seg label='历法' value={form.calendar} options={[['solar', '公历'], ['lunar', '农历']]} onChange={(v) => setForm({ ...form, calendar: v })} />
-        <Text className='field-label'>出生日期</Text>
-        <Input className='text-input' value={form.birth_date} placeholder='如 2000-01-01…' aria-label='出生日期，年-月-日' onInput={(e) => setForm({ ...form, birth_date: e.detail.value })} />
-        <Text className='field-label'>出生时间（24 小时制）</Text>
-        <Input className='text-input' value={form.birth_time} placeholder='如 08:00…' aria-label='出生时间，时:分' onInput={(e) => setForm({ ...form, birth_time: e.detail.value })} />
-        {form.calendar === 'lunar' && (
-          <View className='switch-row'>
-            <Text className='field-label'>闰月出生</Text>
-            <Switch checked={form.is_leap_month} color='#d9b45b' aria-label='闰月出生' onChange={(e) => setForm({ ...form, is_leap_month: e.detail.value })} />
-          </View>
-        )}
+        <BirthDateTimePicker calendar={form.calendar} birth_date={form.birth_date} birth_time={form.birth_time} is_leap_month={form.is_leap_month} onChange={(patch) => setForm({ ...form, ...patch })} />
         {error ? <Text className='form-error' aria-live='polite'>{error}</Text> : null}
         <View className='sticky-cta'>
           <Button className='primary-btn' disabled={busy} onClick={submit}>{busy ? '推算中…' : '推算命格'}</Button>
